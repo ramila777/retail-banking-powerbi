@@ -6,13 +6,13 @@ A two-page Power BI dashboard built on a 4-table retail banking dataset (2020–
 
 ### 1. Overview (transactions)
 
-![Overview](images/overview.png)
+![Overview](Overview.png)
 
 Money movement across the bank: inflow vs outflow trend, channel mix, outflow by transaction category, year-over-year outflow growth and net flow by account type. A quarter slicer filters the whole page.
 
 ### 2. Customers & Geography
 
-![Customers & Geography](images/customers.png)
+![Customers & Geography](Customers.png)
 
 Who the customers are and where they are: customer map by city, account mix, new accounts over time and a city-level view of customers vs average balance. An age-group slicer filters the whole page.
 
