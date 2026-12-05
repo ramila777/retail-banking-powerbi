@@ -1,4 +1,4 @@
-# Retail Banking Analytics Dashboard (Power BI)
+ Retail Banking Analytics Dashboard (Power BI)
 
 A two-page Power BI dashboard built on a 4-table retail banking dataset (2020–2025): customers, accounts, transactions and transaction codes.
 
