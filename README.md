@@ -30,6 +30,8 @@ Who the customers are and where they are: customer map by city, account mix, new
 | Total balance | 30.3bn |
 | Average balance per account | 8.5M |
 
+> Note: the KPI cards (Total Inflow, Total Outflow, Net Flow) cover **customer transactions only**. The category chart and the net flow matrix also include Internal and System transactions, so their totals are higher than the cards.
+
 ## Insights
 
 1. **Inflow exceeds outflow.** Inflow is about 12% higher than outflow, giving a positive net flow of 6.7bn.
