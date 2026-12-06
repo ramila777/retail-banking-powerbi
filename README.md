@@ -4,6 +4,8 @@ A two-page Power BI dashboard built on a 4-table retail banking dataset (2020–
 
 ## Dashboard pages
 
+Full dashboard export: [retail_banking_dashboard.pdf](retail_banking_dashboard.pdf)
+
 ### 1. Overview (transactions)
 
 ![Overview](Overview.png)
@@ -84,10 +86,6 @@ Net Flow = [Total Inflow] - [Total Outflow]
 - Black canvas with an ice-blue and navy palette, white text, consistent card style across both pages.
 - The quarter slicer is used on the Overview page only. Customer and account tables are not linked to the date dimension, so a quarter filter would not change them. The Customers page uses an age-group slicer instead.
 - Map uses a `city_state` column (for example "San Jose, California") to avoid ambiguous city names.
-
-## Dashboard pages
-
-Full dashboard export: [retail_banking_dashboard.pdf](retail_banking_dashboard.pdf)
 
 ## Tools
 
