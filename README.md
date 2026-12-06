@@ -44,7 +44,7 @@ Who the customers are and where they are: customer map by city, account mix, new
 > Data note: outflow YoY growth for 2021 is far higher than for later years, most likely because of a low 2020 base (to be verified). Read the 2021 figure with caution.
 
 
- ## Data model
+## Data model
 
 - `account_transactions` (fact table): amount, channel, transaction type, date
 - `bank_accounts`: account type, status, balance, loan amount
