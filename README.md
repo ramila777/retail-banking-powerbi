@@ -85,6 +85,10 @@ Net Flow = [Total Inflow] - [Total Outflow]
 - The quarter slicer is used on the Overview page only. Customer and account tables are not linked to the date dimension, so a quarter filter would not change them. The Customers page uses an age-group slicer instead.
 - Map uses a `city_state` column (for example "San Jose, California") to avoid ambiguous city names.
 
+## Dashboard pages
+
+Full dashboard export: [retail_banking_dashboard.pdf](retail_banking_dashboard.pdf)
+
 ## Tools
 
 Power BI Desktop, DAX, data modeling.
