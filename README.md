@@ -38,7 +38,7 @@ Who the customers are and where they are: customer map by city, account mix, new
 
 1. **Inflow exceeds outflow.** Inflow is about 12% higher than outflow, giving a positive net flow of 6.7bn.
 2. **Customer transactions dominate.** Customer-category outflow is about 55.7bn, versus roughly 10.9bn for Internal and 4.5bn for System transactions.
-3. **Balanced channel usage.** Each of the five channels (OnlineBanking, MobileApp, InterbankPortal, ATM, Branch) carries roughly 18–21% of transactions.
+3. **Balanced channel usage.** Each of the five channels (OnlineBanking, MobileApp, InterbankPortal, ATM, Branch) carries roughly 19–21% of transactions.
 4. **Account mix.** FixedDeposit is the largest product (1,546 accounts, about 43.5%), followed by Savings (1,007) and Loan (1,000).
 5. **Geographic spread.** Customers are spread across many US cities, with the largest clusters on the California coast and the East Coast.
 6. **Customer net flow comes from Savings.** In the net flow matrix, customer-category transactions appear only on Savings accounts (about 6.7bn net).
