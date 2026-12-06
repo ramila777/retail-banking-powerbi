@@ -41,9 +41,10 @@ Who the customers are and where they are: customer map by city, account mix, new
 5. **Geographic spread.** Customers are spread across many US cities, with the largest clusters on the California coast and the East Coast.
 6. **Customer net flow comes from Savings.** In the net flow matrix, customer-category transactions appear only on Savings accounts (about 6.7bn net).
 
-> Data note: outflow YoY growth for 2021 is far higher than for later years. This is likely because 2020 is a partial year, so the 2021 figure should be read with caution.
+> Data note: outflow YoY growth for 2021 is far higher than for later years, most likely because of a low 2020 base (to be verified). Read the 2021 figure with caution.
 
-## Data model
+
+ ## Data model
 
 - `account_transactions` (fact table): amount, channel, transaction type, date
 - `bank_accounts`: account type, status, balance, loan amount
